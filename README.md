@@ -11,7 +11,7 @@ the billing lifecycle. Customers manage it from the client area.
 - Registration and transfer (auth code) per product, with a configurable TLD allow-list.
 - The domain is checked live against the API at checkout: syntax, allowed TLD, availability and premium status.
 - Nameservers: managed DNS, fixed default nameservers, or nameservers entered by the customer.
-- Optional WHOIS privacy (OpenProvider TLDs, private persons only).
+- Optional WHOIS privacy (supported TLDs, private persons only).
 - IDN support: names are converted to punycode.
 - Problems are caught **before payment**: an incomplete customer profile (missing house number,
   phone number, ...), or a reseller wallet that cannot pay for the order. In the wallet case,
