@@ -385,7 +385,7 @@ class DomainResellerApi extends Server
                 'name' => 'whois_privacy',
                 'type' => 'select',
                 'label' => 'WHOIS privacy',
-                'description' => 'Only available for OpenProvider-routed TLDs and private persons.',
+                'description' => 'Only available for supported TLDs and private persons.',
                 'options' => [
                     'off' => 'Not offered',
                     'optional' => 'Customer can choose at checkout',
